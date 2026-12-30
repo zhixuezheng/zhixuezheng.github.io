@@ -2,7 +2,7 @@
 layout: page
 title: OMEGA
 description: Real-time electrochemical impedance spectroscopy integrated into power converters
-importance: 1
+importance: 2
 category: work
 related_publications: true
 ---
