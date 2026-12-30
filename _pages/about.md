@@ -27,10 +27,13 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-Zhixue Zheng is an Associate Professor in Energy Systems at the FEMTO-ST Institute (CNRS), Université Marie et Louis Pasteur, France. Her research focuses on advanced modeling, monitoring, diagnosis, and health management of complex energy systems, with a particular emphasis on hydrogen technologies and electrochemical energy conversion.
+Zhixue Zheng is an Associate Professor in Energy Systems at the FEMTO-ST Institute (CNRS), Université Marie et Louis Pasteur, France. Her research focuses on the modeling, monitoring, diagnosis, and health management of complex electrochemical and energy conversion systems, with particular emphasis on hydrogen technologies.
 
-Her research interests include proton exchange membrane (PEM) fuel cells, electrochemical impedance spectroscopy (EIS), physics-based modeling, data-driven fault diagnosis and prognostics, and energy management of DC microgrids.
+Her research interests span four complementary areas:
 
-Her work aims to bridge fundamental electrochemical understanding, advanced computational methods, and real-time monitoring technologies to improve the performance, reliability, and sustainability of future energy systems.
+- **Hydrogen Energy Systems:** Modeling, characterization, and health management of proton exchange membrane (PEM) fuel cells and hydrogen-based energy systems.
+- **Electrochemical Impedance Spectroscopy:** Advanced electrochemical impedance spectroscopy (EIS), including converter-based online characterization and real-time monitoring techniques.
+- **Physics-Based Modeling and Intelligent Methods:** Physics-informed modeling, data-driven fault diagnosis, prognostics, and uncertainty quantification for complex electrochemical systems.
+- **Energy Management and Diagnostics:** Health-aware control, diagnosis, and energy management of power converters and DC microgrids.
 
-She is particularly interested in interdisciplinary research combining electrochemical characterization, physics-informed modeling, and intelligent decision-making for next-generation energy technologies.
+Her work aims to bridge fundamental electrochemical understanding, physics-based computational modeling, and intelligent data-driven methods to develop reliable, efficient, and sustainable energy technologies.
