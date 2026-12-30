@@ -6,7 +6,7 @@ subtitle: Associate Professor | FEMTO-ST Institute, CNRS | Université Marie et 
 
 profile:
   align: right
-  image: prof_pic.jpg
+  image: zhixuezheng.webp
   image_circular: false # crops the image to make it circular
   more_info: >
    <p>FEMTO-ST Institute, CNRS</p>
